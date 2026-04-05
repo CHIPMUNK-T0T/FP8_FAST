@@ -1,0 +1,22 @@
+{
+  "started_at_utc": "2026-04-04T14:21:44.689324+00:00",
+  "config_path": "/mnt/d/AI/FP8_fast/benchmark_suite.json",
+  "root_dir": "/mnt/d/AI/FP8_fast",
+  "results_dir": "/mnt/d/AI/FP8_fast/benchmark_results/20260404_232144",
+  "python": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]",
+  "runs_per_case": 10,
+  "warmup_requests": 1,
+  "server": {
+    "host": "127.0.0.1",
+    "base_port": 8100,
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.89,
+    "max_model_len": 4096,
+    "optimization_level": "2",
+    "performance_mode": "interactivity",
+    "startup_timeout_sec": 1800
+  },
+  "finished_at_utc": "2026-04-04T15:09:21.783553+00:00",
+  "request_records": 160,
+  "server_runs": 8
+}

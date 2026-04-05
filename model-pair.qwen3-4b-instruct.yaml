@@ -1,0 +1,8 @@
+pair_name: "qwen3-4b-instruct"
+
+models:
+  - role: "baseline"
+    model_id: "Qwen/Qwen3-4B-Instruct-2507"
+
+  - role: "fp8"
+    model_id: "Qwen/Qwen3-4B-Instruct-2507-FP8"

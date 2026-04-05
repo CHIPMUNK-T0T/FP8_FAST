@@ -1,0 +1,80 @@
+{
+  "runs_per_case": 10,
+  "warmup_requests": 1,
+  "server": {
+    "host": "127.0.0.1",
+    "base_port": 8100,
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.89,
+    "max_model_len": 4096,
+    "optimization_level": "2",
+    "performance_mode": "interactivity",
+    "startup_timeout_sec": 1800
+  },
+  "kv_cache_variants": [
+    {
+      "id": "kv_auto",
+      "kv_cache_dtype": "auto"
+    },
+    {
+      "id": "kv_fp8",
+      "kv_cache_dtype": "fp8_e4m3"
+    }
+  ],
+  "suites": [
+    {
+      "suite_id": "qwen_text",
+      "pair_file": "model-pair.qwen3-4b-instruct.yaml",
+      "task_type": "text",
+      "roles": {
+        "baseline": {
+          "dtype": "bfloat16"
+        },
+        "fp8": {
+          "dtype": "auto"
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "text_300chars_256tokens",
+          "prompt": "FP8量子化の利点と欠点を、日本語で分かりやすく説明してください。専門用語は必要最小限に抑え、約300文字でまとめてください。",
+          "target_chars": 300,
+          "max_tokens": 256
+        },
+        {
+          "task_id": "text_500chars_512tokens",
+          "prompt": "FP8量子化が推論速度、VRAM使用量、品質に与える影響を、日本語で具体的に説明してください。約500文字でまとめてください。",
+          "target_chars": 500,
+          "max_tokens": 512
+        }
+      ]
+    },
+    {
+      "suite_id": "gemma_vl_text",
+      "pair_file": "model-pair.gemma3-4b-it.yaml",
+      "task_type": "text",
+      "roles": {
+        "baseline": {
+          "dtype": "bfloat16"
+        },
+        "fp8": {
+          "dtype": "auto"
+        }
+      },
+      "tasks": [
+        {
+          "task_id": "text_300chars_256tokens",
+          "prompt": "FP8量子化の利点と欠点を、日本語で分かりやすく説明してください。専門用語は必要最小限に抑え、約300文字でまとめてください。",
+          "target_chars": 300,
+          "max_tokens": 256
+        },
+        {
+          "task_id": "text_500chars_512tokens",
+          "prompt": "FP8量子化が推論速度、VRAM使用量、品質に与える影響を、日本語で具体的に説明してください。約500文字でまとめてください。",
+          "target_chars": 500,
+          "max_tokens": 512
+        }
+      ]
+    }
+  ]
+}

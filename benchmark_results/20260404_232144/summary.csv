@@ -1,0 +1,17 @@
+suite_id,variant_id,task_id,model_id,runs,target_chars,max_tokens,model_loading_gib,startup_gpu_delta_mb,ttft_ms_mean,ttft_ms_median,ttft_ms_stdev,tps_mean,tps_median,tps_stdev,output_chars_mean,output_tokens_mean
+gemma_vl_text,baseline__kv_auto,text_300chars_256tokens,google/gemma-3-4b-it,10,300,256,8.58,11655,32.828,34.975,4.009,55.002,54.996,0.744,331.5,173.5
+gemma_vl_text,baseline__kv_auto,text_500chars_512tokens,google/gemma-3-4b-it,10,500,512,8.58,11655,32.374,31.772,3.537,54.871,54.519,1.032,463.8,243.3
+gemma_vl_text,baseline__kv_fp8,text_300chars_256tokens,google/gemma-3-4b-it,10,300,256,8.58,11368,36.387,37.386,4.817,52.188,52.643,1.46,330.7,166.3
+gemma_vl_text,baseline__kv_fp8,text_500chars_512tokens,google/gemma-3-4b-it,10,500,512,8.58,11368,36.307,36.79,3.088,53.975,53.971,1.032,476.5,247
+gemma_vl_text,fp8__kv_auto,text_300chars_256tokens,RedHatAI/gemma-3-4b-it-FP8-dynamic,10,300,256,5.6,11342,352.572,370.124,57.873,5.357,5.353,0.075,322.7,169
+gemma_vl_text,fp8__kv_auto,text_500chars_512tokens,RedHatAI/gemma-3-4b-it-FP8-dynamic,10,500,512,5.6,11342,388.833,378.423,35.046,5.274,5.308,0.112,485.4,250.4
+gemma_vl_text,fp8__kv_fp8,text_300chars_256tokens,RedHatAI/gemma-3-4b-it-FP8-dynamic,10,300,256,5.6,11279,363.542,379.93,60.93,5.185,5.198,0.055,327.8,169.8
+gemma_vl_text,fp8__kv_fp8,text_500chars_512tokens,RedHatAI/gemma-3-4b-it-FP8-dynamic,10,500,512,5.6,11279,415.88,397.81,50.111,4.993,5.085,0.244,477.5,252.7
+qwen_text,baseline__kv_auto,text_300chars_256tokens,Qwen/Qwen3-4B-Instruct-2507,10,300,256,7.61,11202,37.368,38.227,4.542,52.701,53.133,1.11,151,102.3
+qwen_text,baseline__kv_auto,text_500chars_512tokens,Qwen/Qwen3-4B-Instruct-2507,10,500,512,7.61,11202,38.118,37.873,0.832,52.35,52.387,0.395,390.7,264.1
+qwen_text,baseline__kv_fp8,text_300chars_256tokens,Qwen/Qwen3-4B-Instruct-2507,10,300,256,7.61,11565,47.868,46.124,10.245,44.536,44.994,1.613,142.3,98.1
+qwen_text,baseline__kv_fp8,text_500chars_512tokens,Qwen/Qwen3-4B-Instruct-2507,10,500,512,7.61,11565,47.175,42.654,6.895,44.755,44.842,0.524,418.6,287.5
+qwen_text,fp8__kv_auto,text_300chars_256tokens,Qwen/Qwen3-4B-Instruct-2507-FP8,10,300,256,4.23,11701,30.198,30.703,3.561,63.177,63.037,0.364,148.8,95.6
+qwen_text,fp8__kv_auto,text_500chars_512tokens,Qwen/Qwen3-4B-Instruct-2507-FP8,10,500,512,4.23,11701,31.989,31.963,0.539,62.979,62.925,0.274,394.8,263.7
+qwen_text,fp8__kv_fp8,text_300chars_256tokens,Qwen/Qwen3-4B-Instruct-2507-FP8,10,300,256,4.23,11707,31.576,32.289,7.209,60.087,60.336,0.698,178.7,121.6
+qwen_text,fp8__kv_fp8,text_500chars_512tokens,Qwen/Qwen3-4B-Instruct-2507-FP8,10,500,512,4.23,11707,32.754,32.532,0.619,59.852,60.282,1.663,436.6,295.4

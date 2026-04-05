@@ -1,0 +1,8 @@
+pair_name: ""
+
+models:
+  - role: "baseline"
+    model_id: ""
+
+  - role: "fp8"
+    model_id: ""

@@ -1,0 +1,8 @@
+pair_name: "gemma3-4b-it"
+
+models:
+  - role: "baseline"
+    model_id: "google/gemma-3-4b-it"
+
+  - role: "fp8"
+    model_id: "RedHatAI/gemma-3-4b-it-FP8-dynamic"
